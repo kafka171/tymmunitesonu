@@ -7,6 +7,11 @@ import { dirname, resolve } from "node:path";
 const FORM_URL =
   "https://docs.google.com/forms/d/e/1FAIpQLSf6vBuiPprQKBfsazDFkfSoqdgpYuJ9BZJt7n8ZHp73aYMJxw/viewform";
 
+// Google Forms'taki aciklama yerine kullanilacak sabit metin (form.js'e yazilir).
+const DESCRIPTION_OVERRIDE = `Değerli Öğretmenimiz,
+Bu görüşme, Türkiye Yüzyılı Maarif Modeli (TYMM) Öğretim Programları İzleme ve Değerlendirme Çalışmaları kapsamında DKAB/İHL Meslek Dersleri/Arapça derslerinin öğretim programlarının sahadaki uygulanabilirliğini ve geliştirilmesi gereken yönleri hakkında görüşlerinizi almak amacıyla düzenlenmiştir. Değerli görüşleriniz, programın gelecekteki uygulamalarının geliştirilmesine önemli katkılar sağlayacaktır. Paylaşacağınız yanıtlar, eğitim sürecinin daha etkili ve verimli bir şekilde yürütülmesine ışık tutacaktır.
+Görüşme kapsamında vereceğiniz cevapların üçüncü kişilerle paylaşılmayacağını belirtir, değerli katkılarınız için şimdiden teşekkür ederiz.`;
+
 const here = dirname(fileURLToPath(import.meta.url));
 const target = resolve(here, "..", "functions", "_lib", "form.js");
 
@@ -67,7 +72,7 @@ const data = JSON.parse(match[1]);
 const info = data[1];
 const items = info[1];
 const title = clean((html.match(/<title>([^<]*)<\/title>/) ?? [])[1] || "Gorusme Formu");
-const description = clean(info[0] ?? "");
+const description = DESCRIPTION_OVERRIDE || clean(info[0] ?? "");
 
 const sections = [{ id: "genel", title: "Genel Bilgiler", fields: [] }];
 let current = sections[0];

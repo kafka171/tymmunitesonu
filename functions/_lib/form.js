@@ -4,7 +4,7 @@
 
 export const form = {
   title: "Türkiye Yüzyılı Maarif Modeli Ünite/Tema Sonu Görüşme Formu",
-  description: "Değerli Öğretmenimiz,\nBu görüşme, Türkiye Yüzyılı Maarif Modeli (TYMM) Öğretim Programları İzleme ve Değerlendirme Çalışmaları kapsamında Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı’nın sahadaki uygulanabilirliğini ve geliştirilmesi gereken yönleri hakkında görüşlerinizi almak amacıyla düzenlenmiştir. Değerli görüşleriniz, programın gelecekteki uygulamalarının geliştirilmesine önemli katkılar sağlayacaktır. Paylaşacağınız yanıtlar, eğitim sürecinin daha etkili ve verimli bir şekilde yürütülmesine ışık tutacaktır.\nGörüşme kapsamında vereceğiniz cevapların üçüncü kişilerle paylaşılmayacağını belirtir, değerli katkılarınız için şimdiden teşekkür ederiz.",
+  description: "Değerli Öğretmenimiz,\nBu görüşme, Türkiye Yüzyılı Maarif Modeli (TYMM) Öğretim Programları İzleme ve Değerlendirme Çalışmaları kapsamında DKAB/İHL Meslek Dersleri/Arapça derslerinin öğretim programlarının sahadaki uygulanabilirliğini ve geliştirilmesi gereken yönleri hakkında görüşlerinizi almak amacıyla düzenlenmiştir. Değerli görüşleriniz, programın gelecekteki uygulamalarının geliştirilmesine önemli katkılar sağlayacaktır. Paylaşacağınız yanıtlar, eğitim sürecinin daha etkili ve verimli bir şekilde yürütülmesine ışık tutacaktır.\nGörüşme kapsamında vereceğiniz cevapların üçüncü kişilerle paylaşılmayacağını belirtir, değerli katkılarınız için şimdiden teşekkür ederiz.",
   sections: [
     {
       id: "genel",
